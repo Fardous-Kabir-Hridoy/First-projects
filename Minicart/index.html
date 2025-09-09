@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minicart</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+  <section class=" flex items-center justify-center">
+    <div class="w-[741px] flex flex-col border border-black h-[990px] p-6">
+      <h1 class="text-[42px] font-bold">Shopping Cart</h1>
+      <div class="flex gap-1 text-[26px] ">
+        <p class="text-[#8A8A8A]">Buy </p>
+        <p class="font-bold">$122.35</p>
+        <p class="text-[#8A8A8A]"> more and get </p>
+        <p class="font-bold"> free shipping</p>
+      </div>
+      <div class=" flex gap-4 pt-[60px] ">
+        <img src="/Minicart/img/1.jpg" alt="" class="w-[168px] h-[225px]">
+        <div>
+          <h2 class="font-bold text-[22px]">Denim Jacket</h2>
+          <h3 class="text-[#8A8A8A] text-[22px]">Color : Red</h3>
+          <h4 class="text-[22px]">$14.80</h4>
+          <input type="number" value="1" min="1" max="100" class="py-[15px] bg-[#F1F1F1] px-[30px]">
+        </div>
+      </div>
+      <div class="pt-6 ">
+        <div class="w-[613px] h-[1px] border-[#00000063] border  "></div>
+      </div>
+      <div class="flex gap-2 pt-[290px] text-[22px]">
+        <input type="checkbox" name="" id="">
+        <span class="flex gap-1">
+          <p class="text-[#8A8A8A]">For </p>
+          <p class="font-bold">$10.00</p>
+          <p class="text-[#8A8A8A]"> please wrap the product</p>
+        </span>
+      </div>
+      <div class="pt-4">
+        <div class="w-[613px] h-[1px] border-[#00000063] border  "></div>
+      </div>
+      <div class="font-bold text-[22px] flex justify-between w-[610px] py-[30px] h-[32px]">
+        <p>Subtotal</p>
+        <p>$100.00</p>
+      </div>
+      <div class="py-[20px]">
+        <div
+          class="w-[610px] h-[66px]  border border-black bg-black rounded-[8px] flex justify-center items-center text-[22px]">
+          <button class="text-white text-[16px] ">Checkout</button>
+        </div>
+      </div>
+
+      <button class="text-[22px] font-bold underline underline-offset-4 flex justify-center items-center  ">View
+        Cart</button>
+    </div>
+  </section>
+
+</body>
+
+</html>

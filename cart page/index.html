@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <nav class="mx-w-[1280px] h-[58px] mx-[320px] ">
+        <div class="flex justify-between items-center ">
+            <div class="text-[50px] text-[#484848]"> FASCOK </div>
+            <div class="text-[22px] ">
+                <ul class="gap-20 flex justify-center items-center">
+                    <li>Home</li>
+                    <li>shop</li>
+                    <li>products</li>
+                    <li>poges</li>
+
+                </ul>
+            </div>
+            <div class="gap-6 text-[22px]  flex">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-user"></i>
+                <i class="fa-solid fa-star"></i>
+                <div class="flex relative ">
+                    <i class="fa-solid text-[22px] fa-bag-shopping "></i>
+                    <div
+                        class="w-[24px] h-[24px] bg-[#FF0606] border top-0 right-0 text-white transform translate-x-3 -translate-y-3 rounded-full flex justify-center items-center absolute text-[16px] ">
+                        1</div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class=" flex flex-col justify-center items-center pt-[100px]">
+        <h2 class=" text-[42px] ">Shopping Cart</h2>
+        <div class="flex items-center pt-2 gap-2">
+            <p>Home</p>
+            <i class="fa-solid fa-angle-right"></i>
+            <p>Your Shopping Cart</p>
+        </div>
+    </div>
+    <nav class="mx-w-[1280px] h-[50px] mx-[320px] pb-[80px] pt-[100px]">
+        <div class=" flex justify-between text-[22px]">
+            <buttob>Product</buttob>
+            <buttob>Price</buttob>
+            <buttob>Quantity</buttob>
+            <button>Total</button>
+        </div>
+    </nav>
+    <div class="w-[1280px] h-[1px] border border-[#00000063] mx-[320px] "> </div>
+    <section class="w-[1280px] h-[225px] mx-[320px] ">
+        <div class="flex w-[1280px] h-[225px] gap-[90px] ">
+            <!-- left -->
+            <div class=" w-[336px] h-[225px]  gap-4 flex pt-[60px]  ">
+                <img src="/Minicart/img/1.jpg" alt="" class="w-[168px] h-[225px]">
+                <div>
+                    <h2 class="font-bold leading-[20px] text-[22px] w-[176px] h-[56px]">Mini dress with ruffled straps
+                    </h2>
+                    <h3 class="text-[#8A8A8A] text-[22px]">Color : Red</h3>
+                    <p class="text-[22px] text-[#8A8A8A] pt-[40px] underline underline-offset-4">Remove</p>
+                </div>
+            </div>
+            <!-- rignt -->
+            <div class=" w-[1280px] h-[225px] flex  gap-[320px]  items-center">
+                <p>$14.90</p>
+                <span><input type="number" value="1" min="1" max="100" class="py-[15px] bg-[#F1F1F1] px-[30px]"></span>
+                <p>$14.90</p>
+            </div>
+        </div>
+    </section>
+    <div class="pt-[100px]">
+        <div class="w-[1280px] h-[1px] border border-[#00000063] mx-[320px]  "> </div>
+    </div>
+    <section class="flex flex-col items-end mx-w-[1280px] mx-[320px] justify-end">
+        <div>
+            <div class="flex gap-2 pt-[100px] text-[22px]">
+                <input type="checkbox" name="" id="">
+                <span class="flex gap-1">
+                    <p class="text-[#8A8A8A]">For </p>
+                    <p class="font-bold">$10.00</p>
+                    <p class="text-[#8A8A8A]"> please wrap the product</p>
+                </span>
+            </div>
+            <div class="pt-4">
+                <div class="w-[613px] h-[1px] border-[#00000063] border  "></div>
+            </div>
+            <div class="font-bold text-[22px] flex justify-between w-[610px] py-[30px] h-[32px]">
+                <p>Subtotal</p>
+                <p>$100.00</p>
+            </div>
+            <div class="py-[20px]">
+                <div
+                    class="w-[610px] h-[66px]  border border-black bg-black rounded-[8px] flex justify-center items-center text-[22px]">
+                    <button class="text-white text-[16px] ">Checkout</button>
+                </div>
+            </div>
+            <div class="flex justify-center items-center">
+                <button
+                    class="text-[22px] font-bold underline underline-offset-4 flex justify-center items-center  ">View
+                    Cart</button>
+            </div>
+    </section>
+    <section>
+        <div class="mx-w-[1280px] mx-[320px] pt-[150px]">
+            <div class="flex justify-center items-center gap-6">
+                <!-- img 1 -->
+                <div><img src="/Homepag/img 7 sid/image 1.jpg" alt="" class="w-[355px] h-[747px]"></div>
+                <!-- Text box -->
+                <div class="w-[631px] h-[333px]">
+                    <div class="flex flex-col justify-center items-center ">
+                        <h1 class="text-[46px] text-[#484848]">Subscribe To Our Newsletter</h1>
+                        <p class="w-[600px] h-[52px] text-[16px] text-[#8A8A8A ] pt-4 px-6">Lorem ipsum dolor sit amet,
+                            consectetur adipiscing elit. Scelerisque duis ultrices sollicitudin aliquam sem. Scelerisque
+                            duis
+                            ultrices sollicitudin </p>
+                        <div class="pt-[50px] ">
+                            <input type="email" placeholder="michael@ymail.com"
+                                class="w-[631px] h-[86px] border rounded-[8px] text-[22px] px-6">
+                        </div>
+                        <div class="pt-[50px]">
+                            <button class="w-[207px] h-[56px] bg-black text-white rounded-[8px]">Subscribe Now</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- img 2 -->
+                <img src="/Homepag/img 7 sid/image 2.jpg" alt="" class="w-[337px] h-[747px]">
+            </div>
+            <div class=" flex justify-between items-center pt-[100px] ">
+                <h1 class="w-[105px] h-[32px] text-[#484848] font-bold">FASCO</h1>
+                <div>
+                    <ul class="text-[16px] gap-20 flex justify-center items-center text-[#484848] ">
+                        <li>Support Center</li>
+                        <li>Invoicing</li>
+                        <li>Contract</li>
+                        <li>Careers</li>
+                        <li>Blog</li>
+                        <li>FAQ,s</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
